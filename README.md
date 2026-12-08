@@ -4,7 +4,7 @@
 
 **[Скачать последнюю версию](https://github.com/Arturstm/ps-vita-theme-studio-releases/releases/latest)**
 
-Для Apple Silicon (M1 и новее) и macOS 13 или новее. Первый выпуск — **1.0 Alpha 1**.
+Для Apple Silicon (M1 и новее) и macOS 13 или новее. Актуальный выпуск — **1.0 Alpha 2**.
 
 ## Установка
 
